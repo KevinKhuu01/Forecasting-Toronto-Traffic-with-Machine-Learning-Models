@@ -1,0 +1,19 @@
+# PyCharm / IntelliJ
+.idea/
+
+#VS Code    
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# dataset
+data/raw/svc_raw_data_speed_*.csv
